@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "8.2.0"
+  version: "8.3.0"
 
 package:
   name: social-auth-app-django
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/s/social-auth-app-django/social_auth_app_django-${{ version }}.tar.gz
-  sha256: 0fa6809863a821904e5c104e72e30eb8c9ff48720a97c341deb3e29a04122822
+  sha256: ce0c2865685a6405ad87e35161bf4c941215f92334d083b628f61e6f231c7890
 
 build:
   number: 0
